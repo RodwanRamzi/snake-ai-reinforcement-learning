@@ -1,0 +1,16 @@
+# Python Virtual Environments
+.venv/
+ai_env/
+env/
+venv/
+
+# Pycache compiled data folders
+**/__pycache__/
+*.pyc
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Plotly/Streamlit cache logs
+training_logs.csv
