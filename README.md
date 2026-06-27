@@ -22,7 +22,7 @@ The system completely decouples the environment physics from the model training 
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/RodwanRamzi/snake-ai-reinforcement-learning
    cd snake-ai-reinforcement-learning
    ```
 
